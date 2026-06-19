@@ -31,7 +31,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# local helper (QR code page)
+qrcode-expo.html
 
 # typescript
 *.tsbuildinfo
